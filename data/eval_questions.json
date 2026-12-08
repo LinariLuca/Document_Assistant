@@ -1,0 +1,122 @@
+[
+  {
+    "question": "Quanti giorni di vacanza spettano in un anno?",
+    "must_contain": "26 giorni lavorativi"
+  },
+  {
+    "question": "Con quanto anticipo devo chiedere le ferie?",
+    "must_contain": "almeno 15 giorni prima"
+  },
+  {
+    "question": "Entro quando si usano le ferie dell'anno scorso?",
+    "must_contain": "31 marzo"
+  },
+  {
+    "question": "Quante ore di ROL ho?",
+    "must_contain": "32 ore all'anno"
+  },
+  {
+    "question": "Cosa devo fare se mi ammalo?",
+    "must_contain": "entro le 9:00"
+  },
+  {
+    "question": "Quante ore retribuite ho per andare dal dottore?",
+    "must_contain": "8 ore per visite mediche"
+  },
+  {
+    "question": "Quanti giorni di congedo mi spettano per il matrimonio?",
+    "must_contain": "15 giorni di calendario"
+  },
+  {
+    "question": "Quanto rimborsa l'azienda per ogni chilometro con la mia macchina?",
+    "must_contain": "0,40 euro"
+  },
+  {
+    "question": "Quanto posso spendere per una camera d'albergo a Roma?",
+    "must_contain": "160 euro a notte"
+  },
+  {
+    "question": "Quando posso prendere l'aereo invece del treno?",
+    "must_contain": "supera le 4 ore"
+  },
+  {
+    "question": "Fino a quanto mi rimborsano un pranzo?",
+    "must_contain": "25 euro ciascuno"
+  },
+  {
+    "question": "Entro quanti giorni consegno la nota spese?",
+    "must_contain": "entro 10 giorni dal rientro"
+  },
+  {
+    "question": "Posso avere dei soldi in anticipo per un viaggio fuori dall'Italia?",
+    "must_contain": "500 euro"
+  },
+  {
+    "question": "Quanto deve essere lunga la password?",
+    "must_contain": "almeno 14 caratteri"
+  },
+  {
+    "question": "Ogni quanto devo cambiare la password?",
+    "must_contain": "ogni 180 giorni"
+  },
+  {
+    "question": "A chi inoltro una email di phishing?",
+    "must_contain": "security@rossimeccanica.example"
+  },
+  {
+    "question": "Ho perso il portatile, chi chiamo?",
+    "must_contain": "4400"
+  },
+  {
+    "question": "Posso usare la mia chiavetta personale sul computer del lavoro?",
+    "must_contain": "chiavette usb personali"
+  },
+  {
+    "question": "A che ora parte il salvataggio notturno dei file?",
+    "must_contain": "02:00"
+  },
+  {
+    "question": "Quanti giorni a settimana posso lavorare da casa?",
+    "must_contain": "fino a 2 giorni a settimana"
+  },
+  {
+    "question": "In quale giorno devo essere sempre in sede?",
+    "must_contain": "il lunedì è giorno di presenza"
+  },
+  {
+    "question": "In quali orari devo essere reperibile quando lavoro da casa?",
+    "must_contain": "dalle 9:30 alle 12:30"
+  },
+  {
+    "question": "L'azienda paga la mia connessione internet?",
+    "must_contain": "20 euro al mese"
+  },
+  {
+    "question": "A che ora mi presento il primo giorno?",
+    "must_contain": "alle 9:00 per ritirare il badge"
+  },
+  {
+    "question": "Quanto dura la prova per i nuovi assunti?",
+    "must_contain": "90 giorni"
+  },
+  {
+    "question": "Quanto vale il buono pasto?",
+    "must_contain": "8 euro per ogni giorno"
+  },
+  {
+    "question": "Quanto può valere al massimo un regalo di un fornitore?",
+    "must_contain": "50 euro"
+  },
+  {
+    "question": "Come segnalo una violazione in modo anonimo?",
+    "must_contain": "etica@rossimeccanica.example"
+  },
+  {
+    "question": "Entro quanto risponde l'Organismo di Vigilanza?",
+    "must_contain": "entro 7 giorni"
+  },
+  {
+    "question": "Cosa devo fare se un mio parente lavora per un fornitore?",
+    "must_contain": "dichiararlo per iscritto"
+  }
+]
